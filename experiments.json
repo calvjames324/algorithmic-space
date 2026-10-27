@@ -1,0 +1,411 @@
+{
+  "name": "algorithmic-space",
+  "anchors": [
+    "output_query",
+    "return_end",
+    "code_end",
+    "code_mean"
+  ],
+  "conditions": [
+    "code_only",
+    "code_call"
+  ],
+  "models": {
+    "gemma_4_12b": {
+      "model_id": "google/gemma-4-12B",
+      "revision": "023679ed352de9bb66cc873c9009ce3482585c08",
+      "hidden_size": 3840,
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "prompt_format": "base_completion",
+      "runs": [
+        {
+          "dataset_key": "c996defb0fd44c01",
+          "run_key": "dd7fa7c7e2dd07eb",
+          "records": 1600,
+          "remote": "c996defb0fd44c01/gemma_4_12b/dd7fa7c7e2dd07eb"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "dd36914c7446666e",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/gemma_4_12b/dd36914c7446666e"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "55bc3eec84640bac",
+          "records": 800,
+          "remote": "6ae2285b805b49ad/gemma_4_12b/55bc3eec84640bac"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "a604b4b3d6f105d2",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/gemma_4_12b/a604b4b3d6f105d2"
+        }
+      ]
+    },
+    "granite_4_1_8b": {
+      "model_id": "ibm-granite/granite-4.1-8b",
+      "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+      "hidden_size": 4096,
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "prompt_format": "native_chat",
+      "runs": [
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "efe99b11d1b4c577",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/granite_4_1_8b/efe99b11d1b4c577"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "cbaa6bc46b47104d",
+          "records": 800,
+          "remote": "6ae2285b805b49ad/granite_4_1_8b/cbaa6bc46b47104d"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "a0d320a99f9d2531",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/granite_4_1_8b/a0d320a99f9d2531"
+        }
+      ]
+    },
+    "ministral_3_8b": {
+      "model_id": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+      "hidden_size": 4096,
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "prompt_format": "native_chat",
+      "runs": [
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "da2f941d97c09790",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/ministral_3_8b/da2f941d97c09790"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "6c8bda4d8b0d0170",
+          "records": 800,
+          "remote": "6ae2285b805b49ad/ministral_3_8b/6c8bda4d8b0d0170"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "b4cc3434ab4b18a5",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/ministral_3_8b/b4cc3434ab4b18a5"
+        }
+      ]
+    },
+    "qwen_3_5_9b": {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "hidden_size": 4096,
+      "layers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "prompt_format": "native_chat",
+      "runs": [
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "87080aab6401c2c1",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/qwen_3_5_9b/87080aab6401c2c1"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "9ccf7386e6892efd",
+          "records": 800,
+          "remote": "6ae2285b805b49ad/qwen_3_5_9b/9ccf7386e6892efd"
+        },
+        {
+          "dataset_key": "6ae2285b805b49ad",
+          "run_key": "c1ef057c78d790a8",
+          "records": 400,
+          "remote": "6ae2285b805b49ad/qwen_3_5_9b/c1ef057c78d790a8"
+        }
+      ]
+    }
+  },
+  "probe_split": {
+    "train": [
+      "task_070",
+      "task_057",
+      "task_003",
+      "task_033",
+      "task_068",
+      "task_063",
+      "task_094",
+      "task_090",
+      "task_005",
+      "task_060",
+      "task_011",
+      "task_076",
+      "task_016",
+      "task_088",
+      "task_017",
+      "task_077",
+      "task_009",
+      "task_041",
+      "task_035",
+      "task_025",
+      "task_095",
+      "task_056",
+      "task_040",
+      "task_023",
+      "task_100",
+      "task_080",
+      "task_099",
+      "task_089",
+      "task_050",
+      "task_043",
+      "task_002",
+      "task_032",
+      "task_004",
+      "task_073",
+      "task_021",
+      "task_082",
+      "task_061",
+      "task_044",
+      "task_034",
+      "task_054",
+      "task_092",
+      "task_042",
+      "task_010",
+      "task_058",
+      "task_075",
+      "task_069",
+      "task_036",
+      "task_019",
+      "task_030",
+      "task_012",
+      "task_014",
+      "task_072",
+      "task_026",
+      "task_018",
+      "task_066",
+      "task_015",
+      "task_028",
+      "task_074",
+      "task_087",
+      "task_031",
+      "task_097",
+      "task_062",
+      "task_055",
+      "task_081",
+      "task_091",
+      "task_083",
+      "task_045",
+      "task_039",
+      "task_049",
+      "task_013"
+    ],
+    "validation": [
+      "task_007",
+      "task_093",
+      "task_052",
+      "task_029",
+      "task_085",
+      "task_078",
+      "task_098",
+      "task_046",
+      "task_051",
+      "task_048",
+      "task_096",
+      "task_079",
+      "task_001",
+      "task_064",
+      "task_071"
+    ],
+    "test": [
+      "task_020",
+      "task_027",
+      "task_037",
+      "task_047",
+      "task_067",
+      "task_038",
+      "task_024",
+      "task_008",
+      "task_086",
+      "task_022",
+      "task_059",
+      "task_065",
+      "task_053",
+      "task_006",
+      "task_084"
+    ]
+  },
+  "probe_seed": 1729,
+  "gemma_probe": {
+    "first_layer": 15,
+    "dimensions": [
+      128,
+      256
+    ],
+    "steps": 400,
+    "checkpoint_every": 25
+  },
+  "replication_probe": {
+    "first_layer": 5,
+    "dimensions": [
+      256
+    ],
+    "steps": 400,
+    "checkpoint_every": 50,
+    "settings": [
+      {
+        "temperature": 0.07,
+        "hard_weight": 1
+      },
+      {
+        "temperature": 0.05,
+        "hard_weight": 1
+      },
+      {
+        "temperature": 0.07,
+        "hard_weight": 2
+      }
+    ]
+  }
+}

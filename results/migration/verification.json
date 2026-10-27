@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-16",
+  "repository": "algorithmic-space",
+  "local_environment": "uv / CPython 3.13.9",
+  "programs": 1600,
+  "tasks": 100,
+  "dataset_digest": "5841ce9a78ae05e59b4ecb0a14f515d06ed8fcfa4cc4acae9ca92ffd3a14a3cb",
+  "dataset_bytes_identical": true,
+  "modal_checks": {
+    "native_extraction_and_callables": {
+      "status": "passed",
+      "gpu": "NVIDIA L4",
+      "models": ["Gemma4UnifiedTextModel", "GraniteModel", "MistralModel", "Qwen3_5TextModel"],
+      "shape": [2, 4, 2, 32],
+      "run": "https://modal.com/apps/d4js2468/main/ap-g480axAA4sBO69eMxiQSGA"
+    },
+    "metrics": {
+      "status": "passed",
+      "conditional_accuracy_on_fixture": 1.0,
+      "task_retrieval_queries": 320,
+      "run": "https://modal.com/apps/d4js2468/main/ap-X8gCnfmix4nyycfIlWcULQ"
+    },
+    "assembled_metrics": {
+      "status": "passed",
+      "run": "https://modal.com/apps/d4js2468/main/ap-vvAKvP9iyt1M5DiXsofGbE"
+    },
+    "cpca_image_and_paths": {
+      "status": "passed",
+      "contracts": 100,
+      "metadata_rows": 1600,
+      "shards": 51,
+      "run": "https://modal.com/apps/d4js2468/main/ap-AtvUoDlULKyX8E1pqL0wGd"
+    },
+    "probe_training": {
+      "status": "passed",
+      "gpu": "NVIDIA L4",
+      "pipelines": ["gemma_pairwise", "gemma_global", "granite_ministral"],
+      "optimizer_steps_per_pipeline": 2,
+      "weight_shape": [1, 32, 8],
+      "equal_score_loss": 0.3364715576171875,
+      "rust_test_queries": 60,
+      "run": "https://modal.com/apps/d4js2468/main/ap-s0zAaJQK9iGPffHdiUUke8"
+    }
+  },
+  "original_function_comparisons": ["normalize", "cka", "rsa", "algorithm_cpca_subspace", "probe_loss", "probe_gradients"],
+  "plotting": "all analysis and probe plotting entrypoints completed",
+  "saved_measurements": "regenerated JSON summaries match their source summaries",
+  "final_checks": {
+    "imported_project_modules": 55,
+    "png_files_verified": 21,
+    "broken_html_links": 0,
+    "remaining_project_test_files": 0,
+    "uv_sync_frozen": "passed"
+  },
+  "test_files": "temporary smoke-test files removed after passing",
+  "activation_integrity": {
+    "status": "passed",
+    "tensor_shards": 254,
+    "tensor_bytes": 18507412328,
+    "repaired_gemma_shards": 11,
+    "details": "activation_integrity.json",
+    "run": "https://modal.com/apps/d4js2468/main/ap-mwjDpEr5v6QcBVLEor9BWa"
+  },
+  "real_activation_regression": "raw discrimination, CKA and RSA match recorded values at one real layer for each of Gemma, Granite and Ministral; see real_slice_regression.json",
+  "call_preparation": "task_001: all four languages executed; eight matched input slots validated",
+  "scope": "small fixtures and migration integrity; not exhaustive semantics or a full training rerun"
+}

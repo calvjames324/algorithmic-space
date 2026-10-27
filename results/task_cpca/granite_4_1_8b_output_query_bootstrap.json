@@ -1,0 +1,28 @@
+{
+  "model": "granite_4_1_8b",
+  "anchor": "output_query",
+  "condition": "code_only",
+  "test_tasks": 20,
+  "top1": {
+    "raw": 0.63125,
+    "cpca": 0.615625,
+    "difference": -0.015625,
+    "bootstrap_95_percentile": [
+      -0.084375,
+      0.046875
+    ],
+    "improved_tasks": 7,
+    "worsened_tasks": 7
+  },
+  "type_matched_top1": {
+    "raw": 0.753125,
+    "cpca": 0.728125,
+    "difference": -0.025,
+    "bootstrap_95_percentile": [
+      -0.1,
+      0.053125
+    ],
+    "improved_tasks": 4,
+    "worsened_tasks": 7
+  }
+}

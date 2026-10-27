@@ -1,0 +1,28 @@
+{
+  "model": "qwen_3_5_9b",
+  "anchor": "output_query",
+  "condition": "code_only",
+  "test_tasks": 20,
+  "top1": {
+    "raw": 0.503125,
+    "cpca": 0.63125,
+    "difference": 0.128125,
+    "bootstrap_95_percentile": [
+      -0.015625,
+      0.25625
+    ],
+    "improved_tasks": 14,
+    "worsened_tasks": 5
+  },
+  "type_matched_top1": {
+    "raw": 0.659375,
+    "cpca": 0.721875,
+    "difference": 0.0625,
+    "bootstrap_95_percentile": [
+      -0.08125,
+      0.20625
+    ],
+    "improved_tasks": 10,
+    "worsened_tasks": 6
+  }
+}

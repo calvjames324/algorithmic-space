@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithmic Space — Reports and figures</title>
+<style>
+body { max-width: 900px; margin: 48px auto; padding: 0 24px; font: 17px/1.65 system-ui, sans-serif; color: #203048; background: #fafbfe; }
+h1, h2 { line-height: 1.25; } h2 { margin-top: 36px; }
+a { color: #245eb4; } li { margin: 12px 0; } small { color: #536175; }
+code { font-size: .9em; } table { border-collapse: collapse; width: 100%; }
+th, td { padding: 12px; border-bottom: 1px solid #dce3ed; text-align: left; vertical-align: top; }
+</style>
+</head>
+<body>
+<h1>Algorithmic Space</h1>
+<p>Transferred experiment reports, figures and code samples. These are saved historical results, not newly rerun experiments.</p>
+<p><a href="experiment_report.html">Read the complete research report</a> · <a href="../README.md">Technical README</a></p>
+<h2>Dataset and activations</h2>
+<ul>
+<li>The experiment uses 100 task contracts and 1,600 program records: two algorithms, four languages and two A/B implementations per task. The source dataset is not distributed in this repository.</li>
+<li>Local matched call inputs define eight input slots per task and are also excluded from Git.</li>
+<li><a href="../activations/">Activation tensors, metadata and manifests</a>: local files excluded from Git.</li>
+</ul>
+<h2>Reports and figures</h2>
+<p>There are 21 PNG figures, with 10 also available as SVG. Measurements and their plots stay together under <code>results/</code>.</p>
+<table>
+<thead><tr><th>Experiment</th><th>Report</th><th>Figures</th></tr></thead>
+<tbody>
+<tr><td>Initial Gemma 12B probes</td><td><a href="../results/algorithmic_infonce_gemma4_12b/report.html">HTML</a> · <a href="../results/algorithmic_infonce_gemma4_12b/status_update.md">Status update</a></td><td><a href="../results/algorithmic_infonce_gemma4_12b/figures/accuracy.png">Accuracy</a> · <a href="../results/algorithmic_infonce_gemma4_12b/figures/margin.png">Margin</a> · <a href="../results/algorithmic_infonce_gemma4_12b/figures/selected.png">Selected heads</a> · <a href="../results/algorithmic_infonce_gemma4_12b/figures/heatmap.png">Heatmap</a> · <a href="../results/algorithmic_infonce_gemma4_12b/figures/generalization.png">Generalization</a></td></tr>
+<tr><td>Raw all-language algorithm comparison</td><td><a href="../results/raw_algorithm_all_languages_100/report.html">HTML</a></td><td><a href="../results/raw_algorithm_all_languages_100/figures/accuracy.png">Accuracy</a> · <a href="../results/raw_algorithm_all_languages_100/figures/query_languages.png">Query languages</a> · <a href="../results/raw_algorithm_all_languages_100/figures/language_matrix.png">Language matrix</a></td></tr>
+<tr><td>Structural analysis: cosine, CKA, RSA and algorithm cPCA</td><td><a href="../results/algorithm_structure_100/report.html">HTML</a></td><td><a href="../results/algorithm_structure_100/structure.png">Structural metrics</a> · <a href="../results/algorithm_structure_100/cpca.png">Algorithm cPCA</a></td></tr>
+<tr><td>Task cPCA</td><td>Covered in the complete report</td><td><a href="../results/task_cpca/top1.png">Top-1</a> · <a href="../results/task_cpca/type_matched_top1.png">Type-matched retrieval</a> · <a href="../results/task_cpca/code_mean_controls.png">Code-mean controls</a></td></tr>
+<tr><td>Gemma global retrieval and dissimilarity</td><td><a href="../results/algorithmic_global_retrieval_gemma4_12b/report.html">HTML</a></td><td><a href="../results/algorithmic_global_retrieval_gemma4_12b/layers.png">Layers</a> · <a href="../results/algorithmic_global_retrieval_gemma4_12b/selected.png">Selected heads</a> · <a href="../results/algorithmic_global_retrieval_gemma4_12b/histogram_and_distance.png">Hits and distances</a> · <a href="../results/algorithmic_global_retrieval_gemma4_12b/task_differences.png">Task differences</a></td></tr>
+<tr><td>Granite and Ministral probes</td><td><a href="../results/algorithmic_global_probes_granite_ministral/report.html">HTML</a></td><td><a href="../results/algorithmic_global_probes_granite_ministral/layer_curves.png">Layer curves</a> · <a href="../results/algorithmic_global_probes_granite_ministral/selected_vs_raw.png">Selected versus raw</a></td></tr>
+<tr><td>Combined probe comparison</td><td>Covered in the complete report</td><td><a href="../results/comparison/layers.png">Layer comparison</a> · <a href="../results/comparison/selected.png">Selected comparison</a></td></tr>
+</tbody>
+</table>
+<h2>Transfer verification</h2>
+<p><a href="../results/migration/verification.md">Smoke-test record</a> · <a href="../results/migration/activation_integrity.json">Activation integrity audit</a> · <a href="../results/migration/real_slice_regression.json">Real-data regression checks</a></p>
+<p><small>The original residual-lens repository was left unchanged. Successful smoke tests establish the tested paths, not exhaustive correctness of every configuration.</small></p>
+</body>
+</html>

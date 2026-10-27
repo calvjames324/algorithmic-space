@@ -1,0 +1,66 @@
+{
+  "selected": [
+    {
+      "model": "Gemma 4 12B",
+      "layer": 28,
+      "alignment": 0.564975380897522,
+      "cka": 0.7248745262622833,
+      "cka_null95": 0.32242170870304104,
+      "rsa": 0.5751603841781616,
+      "rsa_null95": 0.023248859215527762,
+      "raw_test": 0.925,
+      "pca_test": 0.925,
+      "cpca_test": 0.9291666666666667
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "layer": 27,
+      "alignment": 0.5496148467063904,
+      "cka": 0.6395474672317505,
+      "cka_null95": 0.24830243065953253,
+      "rsa": 0.5328737298647562,
+      "rsa_null95": 0.02127396836876869,
+      "raw_test": 0.9333333333333333,
+      "pca_test": 0.8916666666666667,
+      "cpca_test": 0.9083333333333333
+    },
+    {
+      "model": "Ministral 3 8B",
+      "layer": 21,
+      "alignment": 0.5677756071090698,
+      "cka": 0.6763909757137299,
+      "cka_null95": 0.2982906237244606,
+      "rsa": 0.5469797799984614,
+      "rsa_null95": 0.024092967994511123,
+      "raw_test": 0.9333333333333333,
+      "pca_test": 0.8916666666666667,
+      "cpca_test": 0.9125
+    }
+  ],
+  "condition_replication": [
+    {
+      "model": "Gemma 4 12B",
+      "max_alignment_change": 0.0006845444440841675,
+      "max_cka_change": 0.0026976863543192175,
+      "max_rsa_change": 0.002919589479764284,
+      "max_cpca_test_change": 0.012500000000000067,
+      "selected_call_layer": 28
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "max_alignment_change": 5.924701690673828e-05,
+      "max_cka_change": 0.00030282139778137207,
+      "max_rsa_change": 0.00045552849769592285,
+      "max_cpca_test_change": 0.016666666666666607,
+      "selected_call_layer": 27
+    },
+    {
+      "model": "Ministral 3 8B",
+      "max_alignment_change": 8.26716423034668e-05,
+      "max_cka_change": 0.00015033284823107174,
+      "max_rsa_change": 0.00024637579917907715,
+      "max_cpca_test_change": 0.008333333333333304,
+      "selected_call_layer": 21
+    }
+  ]
+}

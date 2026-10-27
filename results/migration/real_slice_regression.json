@@ -1,0 +1,23 @@
+{
+  "gemma_4_12b": {
+    "layer": 28,
+    "raw_accuracy": 0.9456250071525574,
+    "cka": 0.7248746057351431,
+    "rsa": 0.575160413980484,
+    "status": "matches_recorded_results"
+  },
+  "granite_4_1_8b": {
+    "layer": 27,
+    "raw_accuracy": 0.9231250286102295,
+    "cka": 0.6395474771658579,
+    "rsa": 0.5328738689422607,
+    "status": "matches_recorded_results"
+  },
+  "ministral_3_8b": {
+    "layer": 21,
+    "raw_accuracy": 0.9449999928474426,
+    "cka": 0.6763909558455149,
+    "rsa": 0.546980082988739,
+    "status": "matches_recorded_results"
+  }
+}
